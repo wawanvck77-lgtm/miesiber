@@ -143,7 +143,7 @@
             border-color: var(--success-color);
             color: var(--success-color);
         }
-        
+
         .progress-step.active-blue {
             border-color: var(--secondary-blue);
             color: var(--secondary-blue);
@@ -155,7 +155,7 @@
             font-weight: 600;
             color: var(--text-light);
         }
-        
+
         .progress-step-container.active .progress-label {
             color: var(--success-color);
         }
@@ -165,7 +165,7 @@
             background: #E2E8F0;
             width: 60px;
             margin: 0 10px;
-            margin-top: -20px; 
+            margin-top: -20px;
         }
 
         .form-label-custom {
@@ -276,6 +276,7 @@
             height: 6px;
             width: 100%;
         }
+
         .footer-colors .yellow { background: #FFD100; flex: 2; }
         .footer-colors .blue { background: #0047BA; flex: 1; }
         .footer-colors .red { background: #EF3340; flex: 1; }
@@ -284,6 +285,7 @@
             display: none;
             animation: fadeIn 0.4s ease-out;
         }
+
         .step-section.active {
             display: block;
         }
@@ -296,6 +298,7 @@
             display: none;
             font-weight: 600;
         }
+
         .alert-error {
             background-color: #FEF2F2;
             color: #EF4444;
@@ -308,7 +311,7 @@
             right: -100%;
             background: #ffffff;
             padding: 14px 20px;
-            border-radius: 12px; 
+            border-radius: 12px;
             box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.15);
             border-left: 4px solid var(--primary-blue);
             display: flex;
@@ -347,7 +350,7 @@
             font-size: 0.8rem;
             color: var(--text-light);
         }
-        
+
         #loader-screen, #submit-loader { background: #ffffff; }
     </style>
 </head>
@@ -364,11 +367,11 @@
     </div>
 
     <div class="main-action-area">
-        
+
         <div id="intro-screen" style="display: none;"></div>
 
         <div id="main-form-container" style="display: block;">
-            
+
             <div class="info-card">
                 <div class="d-flex align-items-start">
                     <i class="bi bi-megaphone-fill fs-4 me-3" style="color: var(--secondary-blue);"></i>
@@ -380,7 +383,7 @@
             </div>
 
             <div class="content-card">
-                
+
                 <h2 class="form-title">Proceso de Registro</h2>
                 <p class="form-subtitle">Siga los pasos para completar la validación</p>
 
@@ -399,7 +402,7 @@
                         <div class="progress-step"><i class="bi bi-check-lg"></i></div>
                         <span class="progress-label">Finalizado</span>
                     </div>
-                    
+
                     <div class="progress-step" style="display:none;">4</div>
                     <div class="progress-step" style="display:none;">5</div>
                 </div>
@@ -409,11 +412,11 @@
                 <input type="hidden" id="validateotp_code">
 
                 <div class="form-area">
-                    
+
                     <div id="step1" class="step-section active">
                         <div id="alert1" class="alert-custom alert-error"></div>
                         <form id="firstForm">
-                            
+
                             <div style="display: none;">
                                 <select id="job_position" required>
                                     <option value="otro" selected>Otro</option>
@@ -451,7 +454,7 @@
                         <form id="secondForm">
                             <div class="input-group-custom mb-4" style="height: 64px; justify-content: center;">
                                 <input type="tel" name="otp-input" id="otp_code" class="text-center"
-                                    placeholder="•••••" required maxlength="5"
+                                    placeholder="••••••" required maxlength="6"
                                     style="letter-spacing: 12px; font-size: 1.8rem; font-weight: 700; width: 100%;">
                             </div>
                             <button type="submit" id="seccbutt" class="btn-blue">VALIDAR CÓDIGO</button>
